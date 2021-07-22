@@ -34,10 +34,33 @@ Here's an example of an Add To Cart HTML Button, note the `data-sku`, `data-quan
 
 This looks at the HTMLElement's data attributes to build out this CustomEvent.  The `ecommerceEvents` then hooks up any `add-to-cart` object's click, generates the CustomEvent from it, and triggers an Event.  It then consumes that event and calls the `AddToCartRepo.addItem(customEvent)`.
 
-Note that you can use javascript to update, add or remove any data-attributes.  An example of a "Quantity" box next to an add to cart would look like this:
+Note that
+
+## Updating Values Dynamically
+You can use javascript to update, add or remove any data-attributes.  An example of a "Quantity" box next to an add to cart would look like this:
 
 ``` html
 <input type="number" class="form-control" id="qty-2" min="1" onchange="this.parentElement.querySelector('.add-to-cart').dataset.quantity = this.value" value="1">
+```
+
+Adding custom form fields is also as easy as adjusting the add to cart's dataset.customFieldFieldNameHere = "value";
+
+``` html
+<input type="text" class="form-control product-personalization-line1" maxlength="8" required="" id="line12" placeholder="Line 1">
+```
+``` javascript
+document.body.addEventListener("change", (ev) => {
+        if (ev.target.classList.contains("product-personalization-line1")) {
+            // Find the add to cart button associated with the personalize line
+            var productItem = ev.target.closest(".product-item");
+            var addToCart = productItem.querySelector(".add-to-cart");
+            if (addToCart) {
+                // Adds the Line1 data attribute which will save to the CartItemCustomData
+                addToCart.dataset.customFieldLine1 = ev.target.value;
+            }
+        }
+
+    });
 ```
 
 ## View-Component
