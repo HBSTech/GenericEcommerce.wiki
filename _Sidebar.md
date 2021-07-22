@@ -1,6 +1,6 @@
 * [Installation / Setup](https://github.com/HBSTech/GenericEcommerce/wiki/Installation---Setup)
 * [Design Principle](https://github.com/HBSTech/GenericEcommerce/wiki/Design-Principles)
-* Basic Usage
+* [Basic Usage](https://github.com/HBSTech/GenericEcommerce/wiki/Basic-Usage)
 * Operations and Interfaces
 * Adding to Cart
   * Shopping Cart Operations
