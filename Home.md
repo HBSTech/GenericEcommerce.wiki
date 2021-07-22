@@ -6,6 +6,11 @@ This wiki is broken down into the following sections:
 * Installation / Setup
 * Design Principle
 * Basic Usage
+* Operations and Interfaces
+   * Adding to Cart
+   * Shopping Cart Operations
+   * Checkout Operations
+   * Ecommerce Class Operations
 * Customization Points
    * View Customization
    * Custom Data
