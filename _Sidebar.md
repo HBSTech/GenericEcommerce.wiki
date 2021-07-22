@@ -2,7 +2,7 @@
 * [Design Principle](https://github.com/HBSTech/GenericEcommerce/wiki/Design-Principles)
 * [Basic Usage](https://github.com/HBSTech/GenericEcommerce/wiki/Basic-Usage)
 * Operations and Interfaces
-* Adding to Cart
+  * Adding to Cart
   * Shopping Cart Operations
   * Checkout Operations
   * Ecommerce Class Operations
