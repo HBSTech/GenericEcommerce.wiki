@@ -3,7 +3,7 @@
 * [Basic Usage](https://github.com/HBSTech/GenericEcommerce/wiki/Basic-Usage)
 * Operations and Interfaces
   * [Adding to Cart](https://github.com/HBSTech/GenericEcommerce/wiki/Add-To-Cart)
-  * Shopping Cart Operations
+  * [Shopping Cart Operations](https://github.com/HBSTech/GenericEcommerce/wiki/Shopping-Cart-Operations)
   * Checkout Operations
   * Ecommerce Class Operations
 * Customization Points
