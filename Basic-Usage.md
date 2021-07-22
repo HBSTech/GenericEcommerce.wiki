@@ -38,3 +38,26 @@ document.body.addEventListener("change", (ev) => {
 
     });
 ```
+
+## Displaying Shopping Cart
+You can display the shopping cart through this view-component:
+
+``` csharp
+@await Component.InvokeAsync("Generic.Ecom.ShoppingCart")
+```
+
+Likewise, you can use the Page Template `Generic.Ecom.ShoppingCart` to display the Checkout fully, which you can add to existing page type filters or simply create a Page Type with code name `Generic.Ecommerce`
+
+## Checkout
+
+You can display the checkout through this view-component:
+
+``` csharp
+@await Component.InvokeAsync("Generic.Ecom.Checkout")
+```
+
+Likewise, you can use the Page Template `Generic.Ecom.Checkout` to display the Checkout fully, which you can add to existing page type filters or simply create a Page Type with code name `Generic.Ecommerce`
+
+## Adjusting Views
+View renderings are probably the primary elements you may wish to customize, please see the Customization section of this wiki for instructions.  Please use caution though on altering certain class names, id values, or name values as some of the default javascript hooks up to it.
+
