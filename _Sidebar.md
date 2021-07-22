@@ -1,4 +1,4 @@
-* Installation / Setup
+* [Installation / Setup](https://github.com/HBSTech/GenericEcommerce/wiki/Installation---Setup)
 * Design Principle
 * Basic Usage
 * Operations and Interfaces
