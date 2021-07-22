@@ -35,15 +35,5 @@ Add to the bottom
 <script src="~/hbscommerce/js/ecommerceEvents.js"></script>
 ```
 
-## Adding an Add to Cart
-
-You can add the "Add to Cart" through the below View Component:
-
-``` csharp
-@*This is an example that will add a sku with a custom field of a color to the cart.  In order to just use as normal, remove the CustomerFields property from the AddToCartViewModel.*@ 
-
-@await Component.InvokeAsync("Generic.Ecom.AddToCart", new AddToCartViewModel() { Quantity = 1, SKUGUID = Model.Page.SKUProduct.SKUGUID, CustomFields = new Dictionary<string, object>() { { "color", "red" } } } )
-```
-
 ## Add Payment Gateways
 You may also add any payment gateway you need.  Currently there are 2 payment gateways, [StripeJS](https://www.nuget.org/packages/HBS.Kentico.Ecommerce.StripeJSPaymentGateway/) and shortly we will have an Authorize.Net AcceptJS payment gateway.
