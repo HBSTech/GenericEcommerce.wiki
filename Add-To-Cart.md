@@ -1,4 +1,3 @@
-
 # Add to Cart
 The default Javascript AddToCartRepo can be retrieved through
 `var AddToCartRepo = InitializeEcommerceService('AddToCart')`
@@ -33,8 +32,6 @@ Here's an example of an Add To Cart HTML Button, note the `data-sku`, `data-quan
 ```
 
 This looks at the HTMLElement's data attributes to build out this CustomEvent.  The `ecommerceEvents` then hooks up any `add-to-cart` object's click, generates the CustomEvent from it, and triggers an Event.  It then consumes that event and calls the `AddToCartRepo.addItem(customEvent)`.
-
-Note that
 
 ## Updating Values Dynamically
 You can use javascript to update, add or remove any data-attributes.  An example of a "Quantity" box next to an add to cart would look like this:
