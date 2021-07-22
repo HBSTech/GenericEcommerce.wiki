@@ -4,6 +4,7 @@ Here at HBS, we believe in serving the Kentico Xperience Community by building t
 ## Using the Wiki
 This wiki is broken down into the following sections:
 * Installation / Setup
+* Design Principle
 * Basic Usage
 * Customization Points
    * View Customization
