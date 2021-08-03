@@ -7,7 +7,7 @@
   * [Checkout Operations](https://github.com/HBSTech/GenericEcommerce/wiki/Checkout-Operations#setBillingAddress)
   * [Ecommerce Class Operations](https://github.com/HBSTech/GenericEcommerce/wiki/Ecommerce-Class-Operations)
 * Customization Points
-  * View Customization
+  * [View Customization](https://github.com/HBSTech/GenericEcommerce/wiki/View-Customization)
   * Custom Data
   * JS Event Hooks
   * JS Methods
