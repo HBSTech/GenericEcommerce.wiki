@@ -8,7 +8,7 @@
   * [Ecommerce Class Operations](https://github.com/HBSTech/GenericEcommerce/wiki/Ecommerce-Class-Operations)
 * Customization Points
   * [View Customization](https://github.com/HBSTech/GenericEcommerce/wiki/View-Customization)
-  * Custom Data
+  * [Custom Data](https://github.com/HBSTech/GenericEcommerce/wiki/Custom-Data)
   * JS Event Hooks
   * JS Methods
   * C# Interfaces
