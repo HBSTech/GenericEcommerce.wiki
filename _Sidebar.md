@@ -5,7 +5,7 @@
   * [Adding to Cart](https://github.com/HBSTech/GenericEcommerce/wiki/Add-To-Cart)
   * [Shopping Cart Operations](https://github.com/HBSTech/GenericEcommerce/wiki/Shopping-Cart-Operations)
   * [Checkout Operations](https://github.com/HBSTech/GenericEcommerce/wiki/Checkout-Operations#setBillingAddress)
-  * Ecommerce Class Operations
+  * [Ecommerce Class Operations](https://github.com/HBSTech/GenericEcommerce/wiki/Ecommerce-Class-Operations)
 * Customization Points
   * View Customization
   * Custom Data
