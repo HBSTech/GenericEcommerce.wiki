@@ -1,6 +1,6 @@
 # Shopping Cart Operations
-The default Javascript ShoppingCartRepo can be retrieved through
-`var ShoppingCartRepo = InitializeEcommerceService('ShoppingCart')`
+The default Javascript shoppingCart can be retrieved through
+`var shoppingCart = InitializeEcommerceService('ShoppingCart')`
 
 This allows you to remove or update cart items, as well handling the cart totals.
 
@@ -21,7 +21,7 @@ This call updates the totals input elements.  By default, it looks for a block H
 ---
 
 ``` javascript
-ShoppingCartRepo.updateTotals();
+shoppingCart.updateTotals();
 ```
 
 This is automatically called by default when an item is removed from the cart, the cart is updated from the checkout screen.
@@ -66,7 +66,7 @@ shoppingCart.updateItem(cartItemEvent);
 ```
 
 ## Html Helpers
-The ShoppingCartRepo has an `updateItemEvent(el: HTMLElement)` that is triggered on the change of the `.cart-item-units` input field.  It then looks to a parent `.cart-item` element, and grabs the child inputs with names `ID`, `SKUID`, and `Units`, along with the `.cart-item-subtotal span` to handle the update.
+The shoppingCart has an `updateItemEvent(el: HTMLElement)` that is triggered on the change of the `.cart-item-units` input field.  It then looks to a parent `.cart-item` element, and grabs the child inputs with names `ID`, `SKUID`, and `Units`, along with the `.cart-item-subtotal span` to handle the update.
 
 Your HTML should look like this if you wish to implement yourself:
 
@@ -127,7 +127,7 @@ shoppingCart.updateItem(cartItemEvent);
 ```
 
 ## Html Helpers
-The ShoppingCartRepo has an `remoteItemEvent(el: HTMLElement)` that is triggered on the click of the `.cart-item-remove-btn` element field (or it's parent).  It then looks to a parent `.cart-item` element, and grabs the child input with names `ID` and uses it's value to create and handle the remove event.
+The shoppingCart has an `remoteItemEvent(el: HTMLElement)` that is triggered on the click of the `.cart-item-remove-btn` element field (or it's parent).  It then looks to a parent `.cart-item` element, and grabs the child input with names `ID` and uses it's value to create and handle the remove event.
 
 Your HTML should look like this if you wish to implement yourself:
 
