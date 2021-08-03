@@ -1,6 +1,6 @@
 # Add to Cart
-The default Javascript AddToCartRepo can be retrieved through
-`var AddToCartRepo = InitializeEcommerceService('AddToCart')`
+The default Javascript addToCart can be retrieved through
+`var addToCart = InitializeEcommerceService('AddToCart')`
 
 
 This allows you to add an item to the cart.  The model should contain a dictionary `detail` with key value pairs.  Aside from the required key values, extra properties passed will be stored in the COM_ShoppingCartSKU.CartItemCustomData in the database.
@@ -20,18 +20,18 @@ var myAddToCartEvent = new CustomEvent("add-to-cart", {
   }
 });
 
-AddToCartRepo.addItem(myAddToCartEvent);
+addToCart.addItem(myAddToCartEvent);
 ```
 
 ## Html Helpers
-The AddToCartRepo has an `addToCartEvent(el: HTMLElement)` that takes the given HTMLElement and converts it into an Add to Cart CustomEvent.
+The addToCart has an `addToCartEvent(el: HTMLElement)` that takes the given HTMLElement and converts it into an Add to Cart CustomEvent.
 
 Here's an example of an Add To Cart HTML Button, note the `data-sku`, `data-quantity`, and `data-custom-field-xxxx` fields.  Anything that is data-custom-field-fieldname is saved as CartItemCustomData upon submission:
 ``` html
 <a href="#" title="Add Product To Cart" data-sku="ba784a4e-3458-43fb-a1fc-885375c8a0a8" data-quantity="2" data-custom-field-productid="2" data-custom-field-name="Cheddar Cheesy Scarf - Personalized" class="btn btn-primary add-to-cart input-group-append rounded-right" data-custom-field-line1="Test" data-custom-field-line2="Hello">Add To Cart</a>
 ```
 
-This looks at the HTMLElement's data attributes to build out this CustomEvent.  The `ecommerceEvents` then hooks up any `add-to-cart` object's click, generates the CustomEvent from it, and triggers an Event.  It then consumes that event and calls the `AddToCartRepo.addItem(customEvent)`.
+This looks at the HTMLElement's data attributes to build out this CustomEvent.  The `ecommerceEvents` then hooks up any `add-to-cart` object's click, generates the CustomEvent from it, and triggers an Event.  It then consumes that event and calls the `addToCart.addItem(customEvent)`.
 
 ## Updating Values Dynamically
 You can use javascript to update, add or remove any data-attributes.  An example of a "Quantity" box next to an add to cart would look like this:
