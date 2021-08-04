@@ -9,12 +9,12 @@ This View Component's HTML is injected onto the page, and any `<script>` tag tha
 
 ## JavaScript
 ### Implement payment method
-The first step is to create a `payment` method and append it to the `checkout` property  (initialized by the default `ecommerceEvents.js`).  This will either be triggered after the Order is created, or if the order is created, once you submit payment (in the next step).  
+The first step is to create a `payment` method and append it to the `checkout` property  (initialized by the default [ecommerceEvents.js](https://github.com/HBSTech/GenericEcommerce/blob/master/wwwroot/js/ecommerceEvents.js)).  This will either be triggered after the Order is created, or if the order is created, once you submit payment (in the next step).  
 
 Ultimately this method should finalize or preserve your payment, then dispatch the `payment-result` event via the `document.body.dispatchEvent(checkout.paymentResultEevnt(paymentResultJson))`, which will trigger finalizing and redirecting if the `paymentResultJson.paymentSuccessful` value is true, or render the `paymentResultJson.message` if the paymentSuccessful is false.
 
  ### Check Order Creation
- Once a person has entered their payment information, it is important that Kentico creates the Order Object before payment initializes.  When an order is created, the `checkout`  (initialized by the default `ecommerceEvents.js`) property will contain the orderGUID property.  
+ Once a person has entered their payment information, it is important that Kentico creates the Order Object before payment initializes.  When an order is created, the `checkout`  (initialized by the default [ecommerceEvents.js](https://github.com/HBSTech/GenericEcommerce/blob/master/wwwroot/js/ecommerceEvents.js)) property will contain the orderGUID property.  
  
 If this value is not present, then the order needs to be created.  So on your payment gateway's 'pay' button, execute the following:
 
