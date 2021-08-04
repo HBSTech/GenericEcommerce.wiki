@@ -37,3 +37,4 @@ shoppingCart.removeItem = function(event) {
 
 ```
 
+Keep in mind it is probably better to leverage TypeScript than render the normal javascript like this.  In the repository there are the typescript definition files for each object and function so you can mimic them.
