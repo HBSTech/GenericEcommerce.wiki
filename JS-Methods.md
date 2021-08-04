@@ -1,5 +1,3 @@
-
-# JS Method Overrides
 As with any Javascript library, you can extend and overwrite elements within it.  If you desire to implement your own handling of certain aspects of the JavaScript libraries, you can replace the functions like this:
 
 ```javascript
