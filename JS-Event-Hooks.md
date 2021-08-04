@@ -1,5 +1,3 @@
-
-# Javascript Event Hooks
 In order to make this tool as universal as possible, almost all operations, messages, and interaction points are run through `CustomEvent`s that are dispatched on the document.body.  This allows you to trigger or hook into the various events and perform your own custom logic.
 
 ## Listening to Events
