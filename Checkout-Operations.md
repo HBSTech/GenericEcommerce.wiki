@@ -1,4 +1,3 @@
-# Checkout Operations
 ## Navigation
 * [Initialization](#Initialization)
 * [Checkout Cart](#CheckoutCart)
