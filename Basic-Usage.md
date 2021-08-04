@@ -1,4 +1,3 @@
-# Basic Usage
 The principle behind the Generic Ecommerce is to have a simple client-side driven Ecommerce interface, with generalized Interface and APIs, driven by Kentico Xperience's API.  
 
 
