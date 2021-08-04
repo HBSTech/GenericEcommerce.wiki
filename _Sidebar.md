@@ -9,7 +9,7 @@
 * Customization Points
   * [View Customization](https://github.com/HBSTech/GenericEcommerce/wiki/View-Customization)
   * [Custom Data](https://github.com/HBSTech/GenericEcommerce/wiki/Custom-Data)
-  * JS Event Hooks
+  * [JS Event Hooks](https://github.com/HBSTech/GenericEcommerce/wiki/JS-Event-Hooks)
   * JS Methods
   * C# Interfaces
 * Creating Custom Payment Gateways
