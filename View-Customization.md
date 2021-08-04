@@ -1,5 +1,3 @@
-
-# View Customization
 A common customization point is the view rendering of the Generic Ecommerce.  The default implementation has it's views compiled in the projects Razor Class Library, meaning that you can't directly modify them.  However, every place that calls a view gets the view path from the [EcommerceOptions](https://github.com/HBSTech/GenericEcommerce/blob/master/EcommerceOptions.cs) static strings.
 
 During the startup, you can set these static strings on this class to point to your own custom view paths, which will then adjust all renderings to use that new view path.
