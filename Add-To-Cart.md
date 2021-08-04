@@ -1,4 +1,3 @@
-# Add to Cart
 The default Javascript addToCart can be retrieved through
 `var addToCart = InitializeEcommerceService('AddToCart')`
 
