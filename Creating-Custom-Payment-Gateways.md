@@ -1,4 +1,4 @@
-Custom Payment Gateways ultimately boil down to a custom ViewComponent with JavaScript hooks into the ecommerce libraries.  Creating a custom payment gateway should take roughly 3-10 hours, depending on complexity of the payment gateway.  Let's break down the processes and then go into detail.
+Custom Payment Gateways ultimately boil down to a custom ViewComponent with JavaScript hooks into the ecommerce libraries, and an API to handle the payment events and order updates.  Creating a custom payment gateway should take roughly 3-10 hours, depending on complexity of the payment gateway.  Let's break down the processes and then go into detail.
 
 ## ViewComponent
 When a user selects a payment method, the Generic Ecommerce attempts to load the view-component with name `Generic.Ecom.ThePaymentOptionCodeName` (of course, ThePaymentOptionCodeName should be the value found in Kentico's Admin -> Store Configuration -> Payment Methods -> Code name field).
