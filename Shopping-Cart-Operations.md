@@ -1,4 +1,3 @@
-# Shopping Cart Operations
 The default Javascript shoppingCart can be retrieved through
 `var shoppingCart = InitializeEcommerceService('ShoppingCart')`
 
