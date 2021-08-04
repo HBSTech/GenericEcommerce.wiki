@@ -22,17 +22,19 @@ If this value is not present, then the order needs to be created.  So on your pa
 checkout.sendCreateOrder = async function (ev) {
 	ev.preventDefault();
 	if (!checkout.orderGUID) {
+                // Initializes the Order Creation logic, this will attempt to trigger checkout.payment once done
 		document.body.dispatchEvent(checkout.createOrderEvent);
 	} else {
+                // Order is already created, proceed to attempt to pay
 		await checkout.payment(null);
 	}
 }
 ```
 
 ## Controller API to Pay
-Your payment gateway will need to at some point update the Kentico Order with a Payment Successful or payment failure.  
+Your payment gateway will need to update the Kentico Order with a Payment Successful or payment failure.  
 
-In order to do this, you will need to (in your Controller's Action) get the order based on the OrderGUID (`checkout.orderGUID`), and then create a new `PaymentResultInfo` and call `order.UpdateOrderStatus(thePaymentResultInfo);`
+In order to do this, you will need to create a JsonResult action on a controller, and in it get the order based on the OrderGUID (`checkout.orderGUID`), and then create a new `PaymentResultInfo` and call `order.UpdateOrderStatus(thePaymentResultInfo);`
 
 Lastly it should return a JsonResult with `PaymentSuccessful` (true/false) and optionally a `Message` (especially if false).
 
