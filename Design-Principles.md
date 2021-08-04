@@ -1,5 +1,4 @@
 
-# Design Principle
 The Generic Ecommerce system was design to have each component relatively agnostic of the other elements, and each piece you can overwrite and adjust.
 
 ## Client Side Libraries/Events
