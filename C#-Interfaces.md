@@ -1,5 +1,3 @@
-
-# C# Interfaces
 As with any good design, all of the operations in the GenericEcommerce system are done through dependency injection, with Interfaces you yourself can implement and overwrite.
 
 Since all source code is available as well, you can very easily copy one of the implementations and adjust as needed.  To use your own implementation, after you initialize the services (defaults), just implement your own:
