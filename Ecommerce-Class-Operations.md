@@ -1,5 +1,3 @@
-
-# Ecommerce Class Operations
 The default Javascript addToCart can be retrieved through
 `var ecommerceClass= InitializeEcommerceService('EcommerceClass')`
 
