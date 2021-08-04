@@ -11,5 +11,5 @@
   * [Custom Data](https://github.com/HBSTech/GenericEcommerce/wiki/Custom-Data)
   * [JS Event Hooks](https://github.com/HBSTech/GenericEcommerce/wiki/JS-Event-Hooks)
   * [JS Methods](https://github.com/HBSTech/GenericEcommerce/wiki/JS-Methods)
-  * C# Interfaces
+  * [C# Interfaces](https://github.com/HBSTech/GenericEcommerce/wiki/C%23-Interfaces)
 * Creating Custom Payment Gateways
