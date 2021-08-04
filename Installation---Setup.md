@@ -1,5 +1,3 @@
-# Installation / Setup
-
 ## Install Nuget Package
 Install on the .net Core MVC project the [HBS.Kentico.Ecommerce](https://www.nuget.org/packages/HBS.Kentico.Ecommerce/) package.
 
