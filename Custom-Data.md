@@ -1,5 +1,3 @@
-
-# Custom Data
 Often you will need to set custom data with your products, which can help determine things like product configuration, personalization, etc.  There are multiple ways to configure, we'll go through them here.
 
 # Cart Item Custom Data
