@@ -1,20 +1,24 @@
+
 # View Customization
-A common customization point is the view rendering of the Generic Ecommerce.  The default implementation has it's views compiled in the projects Razor Class Library, meaning that you can't directly modify them, but you can replace them.
+A common customization point is the view rendering of the Generic Ecommerce.  The default implementation has it's views compiled in the projects Razor Class Library, meaning that you can't directly modify them.  However, every place that calls a view gets the view path from the [EcommerceOptions](https://github.com/HBSTech/GenericEcommerce/blob/master/EcommerceOptions.cs) static strings.
 
-In MVC.net Core, if you create a local view file that matches the same location as a Razor Class Libraries' view, then the site will default to yours.  Thus, for any view you want to modify, you simply need to:
+During the startup, you can set these static strings on this class to point to your own custom view paths, which will then adjust all renderings to use that new view path.
 
-1. Find the path to the view you want to modify
-2. Create a new view at that location with the same view name
+## Steps to implement custom Views
 
-## [Generic.Ecom.EcommerceOptions](https://github.com/HBSTech/GenericEcommerce/blob/master/EcommerceOptions.cs)
-This class contains a static list of all the views that are used within the Generic Ecommerce.  This will help you identify the path you will need to place your view.  For example, if you wish to overwrite the `CartItemPartialView`, then you will need to create a new View at `~/EcommerceAreas/ShoppingCart/Views/_CartItem.cshtml`
+1. Create your new View you want to overwrite (you can start with the existing view and modify from there if you wish)
+2. In your `Startup`'s `Configure(IApplicationBuilder app)` method, set the EcommerceOptions.[TheViewYouWantToOverwrite] to your view path.
 
-**AddToCartView** - Default rendering of the Add to Cart Button, used by the AddToCart View Component
-**CartView** - Main Shopping Cart Display, used on the Shopping Cart Page
-**CartItemPartialView** - Individual rendering of a cart Item for the Shopping Cart Page
-**CartTotalsPartialView** - Used for the Totals displayed in the Shopping Cart Page
-**CartTillFreeShippingPartialView** - Display of the amount till free shipping on the Shopping Cart Page
-**CheckoutView** - The main view of the single page Checkout.
-**CheckoutCartPartialView** - Displays the cart items, summary, coupons and other information on the Checkout Page.
-**PaymentGatewayView** - Currently not used.
-**EccommerceMasterPage** - The location the Shopping Cart and Checkout use as their layout.  This view does not actually exist but is commonly where the layout is.
+```csharp
+
+public Startup {
+	...
+	public void Configure(IApplicationBuilder app) {
+		...
+		// Set to custom Views
+		EcommerceOptions.CartItemPartialView = "~/Views/Ecommerce/_CartItem.cshtml";
+		EcommerceOptions.CheckoutCartPartialView = "~/Views/Ecommerce/_CheckoutCart.cshtml";
+		EcommerceOptions.CheckoutView = "~/Views/Ecommerce/CheckoutContainer.cshtml";
+	}
+}
+```
