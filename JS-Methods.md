@@ -2,35 +2,35 @@ As with any Javascript library, you can extend and overwrite elements within it.
 
 ```javascript
 // Imports
-const addToCart = InitializeEcommerceService("AddToCart");
-const checkout = InitializeEcommerceService("Checkout");
-const shoppingCart = InitializeEcommerceService("ShoppingCart");
-const ecommerceClass = InitializeEcommerceService("EcommerceClass");
+const customAddToCart = addToCart || InitializeEcommerceService("AddToCart");
+const customCheckout = checkout || InitializeEcommerceService("Checkout");
+const customShoppingCart = shoppingCart || InitializeEcommerceService("ShoppingCart");
+const customEcommerceClass = ecommerceClass|| InitializeEcommerceService("EcommerceClass");
 
 // Override with a custom plea
-shoppingCart.removeItem = function(event) {
-        return __awaiter(this, void 0, void 0, function* () {
+customShoppingCart.removeItem = function(event) {
+
 	        // Custom plea
 			if(window.confirm("You don't really want to remove this item, do you?  I mean, it's a really cool item!")) {
 			
-	            return EcommerceClassRepo.ajax("/ShoppingCart/RemoveItem", {
+	            return ecommerceClass.ajax("/ShoppingCart/RemoveItem", {
 	                method: "POST",
 	                body: event.detail.ID.toString(),
-	                headers: EcommerceClassRepo.getPostHeaders()
+	                headers: ecommerceClass.getPostHeaders()
 	            }).then((response) => {
 	                return response.json();
 	            }).then((json) => {
 	                if (json.message) {
-	                    document.body.dispatchEvent(EcommerceClassRepo.showAlertEvent(json.message));
+	                    document.body.dispatchEvent(ecommerceClass.showAlertEvent(json.message));
 	                }
 	                return json.html;
 	            }).catch((error) => {
-	                document.body.dispatchEvent(EcommerceClassRepo.showAlertEvent(error.message));
+	                document.body.dispatchEvent(ecommerceClass.showAlertEvent(error.message));
 	            });
             } else {
 	            return null;
             }
-        });
+
     }
 
 ```
