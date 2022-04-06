@@ -20,8 +20,8 @@ customShoppingCart.removeItem = function(event) {
 	            }).then((response) => {
 	                return response.json();
 	            }).then((json) => {
-	                if (json.message) {
-	                    document.body.dispatchEvent(ecommerceClass.showAlertEvent(json.message));
+	                if (json.alert) {
+	                    document.body.dispatchEvent(ecommerceClass.showAlertEvent(json.alert));
 	                }
 	                return json.html;
 	            }).catch((error) => {
